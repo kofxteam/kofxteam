@@ -29,7 +29,9 @@
   "premiumOn": true,
   "filters": {},
   "roles": {},
-  "prefixes": {},
+  "prefixes": {
+    "8366103363": "/"
+  },
   "autoAi": {
     "8745395442": true
   },
@@ -39,5 +41,5 @@
   "chatMode": {},
   "gambarMenu": "",
   "laguMenu": "",
-  "updatedAt": "2026-12-03T14:02:10.352Z"
+  "updatedAt": "2026-12-03T14:19:38.457Z"
 }
