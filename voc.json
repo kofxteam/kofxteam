@@ -33,8 +33,7 @@
     "8366103363": "/"
   },
   "autoAi": {
-    "8745395442": true,
-    "8544361781": true
+    "8745395442": true
   },
   "blocklist": {},
   "welcome": {},
@@ -42,5 +41,5 @@
   "chatMode": {},
   "gambarMenu": "",
   "laguMenu": "",
-  "updatedAt": "2026-12-04T05:19:37.248Z"
+  "updatedAt": "2026-12-04T05:24:41.494Z"
 }
