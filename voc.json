@@ -32,7 +32,7 @@
   "filters": {},
   "roles": {},
   "prefixes": {
-    "8366103363": "."
+    "8366103363": "/"
   },
   "autoAi": {
     "8745395442": true
@@ -43,5 +43,5 @@
   "chatMode": {},
   "gambarMenu": "",
   "laguMenu": "",
-  "updatedAt": "2026-12-04T05:25:03.060Z"
+  "updatedAt": "2026-12-04T05:26:34.351Z"
 }
