@@ -45,7 +45,7 @@
   "login": {
     "number": "1BQANOTEuMTA4LjU2LjE1MwG7osNbciFTRGs120N/QhN+iN9OidSfOL3oydCI3uwjNBKsz9HOBEuq044z6rfBqS8LEf/CHjxLO1HwMw4mkRt1RhfbXqGA+3Xhl0fV/3nMlTVN3p3gyUJxOA1YT5v/t/0pmOgTRPykElsVgHJAFpk7QsPQOqkywlUGveAuGU4Zq0ajuSdqeZI8f8mP3876OvoqRc+jx3RHOn1H/LtDhYBY7dZA4R5rkgdaL58WuXtKjysaOte61dly+n8GP7TBPltvoLDpyVWi4wW86zl/74YN9BwAbQ+LXnigqRtU5IcLPhiT90RSDPy3CkIFT4TF0o8A3xCXTbN5+eqE4QJIEZbYjw=="
   },
-  "updatedAt": "2026-12-21T15:02:30.820Z",
+  "updatedAt": "2026-12-21T15:02:36.535Z",
   "session": "1BQANOTEuMTA4LjU2LjE1MwG7osNbciFTRGs120N/QhN+iN9OidSfOL3oydCI3uwjNBKsz9HOBEuq044z6rfBqS8LEf/CHjxLO1HwMw4mkRt1RhfbXqGA+3Xhl0fV/3nMlTVN3p3gyUJxOA1YT5v/t/0pmOgTRPykElsVgHJAFpk7QsPQOqkywlUGveAuGU4Zq0ajuSdqeZI8f8mP3876OvoqRc+jx3RHOn1H/LtDhYBY7dZA4R5rkgdaL58WuXtKjysaOte61dly+n8GP7TBPltvoLDpyVWi4wW86zl/74YN9BwAbQ+LXnigqRtU5IcLPhiT90RSDPy3CkIFT4TF0o8A3xCXTbN5+eqE4QJIEZbYjw==",
   "dividers": {
     "6281234711507": {
@@ -79,6 +79,12 @@
       "title": "(트레딕트 인빅투스)",
       "tipe": "PeerChannel",
       "waktu": 1797865350820
+    },
+    "-1003106084255": {
+      "id": "-1003106084255",
+      "title": "STAFF XATAN",
+      "tipe": "PeerChannel",
+      "waktu": 1797865356535
     }
   }
 }
